@@ -1,0 +1,8 @@
+{
+  "name": "sales-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daily Sales Ledger static site served by a tiny Node server",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
